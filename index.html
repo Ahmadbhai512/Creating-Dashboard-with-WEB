@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1120">
+<title>Global Mart | Sales Intelligence</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+<div class="app">
+
+<aside class="sidebar" id="sidebar">
+ <button class="sidebar-close" id="sidebarClose" type="button" aria-label="Close navigation">×</button>
+ <div class="brand">
+  <div class="logo">G</div>
+  <div>
+   <b>GLOBAL MART</b>
+   <small>INTERNATIONAL · ANALYTICS</small>
+  </div>
+ </div>
+
+ <div class="nav-label">Workspace</div>
+
+ <nav class="nav" id="nav">
+  <button class="active" data-page="overview"><span class="ico">◈</span> Executive Overview</button>
+  <button data-page="sales"><span class="ico">↗</span> Sales Analysis</button>
+  <button data-page="countries"><span class="ico">◎</span> Country Analysis</button>
+  <button data-page="cities"><span class="ico">⌖</span> City Analysis</button>
+  <button data-page="products"><span class="ico">▦</span> Product Analysis</button>
+  <button data-page="customers"><span class="ico">♙</span> Customer Analysis</button>
+  <button data-page="profit"><span class="ico">◉</span> Profit & Loss</button>
+  <button data-page="regions"><span class="ico">✥</span> Regional Performance</button>
+  <button data-page="orders"><span class="ico">▤</span> Order Analysis</button>
+  <button data-page="report"><span class="ico">▣</span> Business Report</button>
+ </nav>
+
+ <div class="sidebar-foot">
+  ● Demo environment<br><br>
+  Sample company data · FY 2025<br>
+  All figures are illustrative.
+ </div>
+</aside>
+
+<button class="sidebar-overlay" id="sidebarOverlay" type="button" aria-label="Close navigation"></button>
+
+<main class="main">
+
+ <div class="topbar">
+  <div class="topbar-left">
+   <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
+    <span></span><span></span><span></span>
+   </button>
+   <div class="crumb">
+    Workspace / <span id="crumb">Executive Overview</span>
+   </div>
+  </div>
+
+  <div class="top-actions">
+   <div class="theme-picker" aria-label="Dashboard color theme">
+    <button type="button" class="theme-swatch theme-default active" data-theme="default" aria-label="Default theme" title="Default"></button>
+    <button type="button" class="theme-swatch theme-green" data-theme="green" aria-label="Green theme" title="Green"></button>
+    <button type="button" class="theme-swatch theme-blue" data-theme="blue" aria-label="Blue theme" title="Blue"></button>
+    <button type="button" class="theme-swatch theme-red" data-theme="red" aria-label="Red theme" title="Red"></button>
+    <button type="button" class="theme-swatch theme-yellow" data-theme="yellow" aria-label="Yellow theme" title="Yellow"></button>
+    <button type="button" class="theme-swatch theme-white" data-theme="white" aria-label="White theme" title="White"></button>
+   </div>
+   <span class="pill">◷ &nbsp; FY 2025</span>
+   <span class="pill">● &nbsp; Live demo</span>
+   <div class="avatar">GM</div>
+  </div>
+ </div>
+
+ <div id="content"></div>
+
+ <div class="footer">
+  GLOBAL MART INTERNATIONAL · SALES INTELLIGENCE PLATFORM · DEMONSTRATION DATA ONLY
+ </div>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
